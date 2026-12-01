@@ -39,6 +39,7 @@ public class GameUI
         System.out.println("#: 벽  .: 통로  P: 플레이어  E: 출구");
         System.out.println("K: 열쇠  D: 잠긴 문  O: 열린 문  T: 함정");
         System.out.println("문을 열 때 열쇠 1개를 사용합니다. 열린 문은 계속 통과할 수 있습니다.");
+        System.out.println("함정은 숨겨져 있어 통로(.)처럼 보이며, 밟으면 T로 드러납니다.");
         System.out.println("함정에 들어갈 때마다 체력이 20 감소하고, 0이면 게임 오버입니다.");
         System.out.println("이동에 성공했을 때만 이동 횟수가 증가합니다.");
         System.out.println("새 스테이지와 재시작 시 체력 100, 열쇠 0, 이동 횟수 0으로 초기화됩니다.");
