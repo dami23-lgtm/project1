@@ -42,7 +42,8 @@ public class GameUI
         System.out.println("함정은 숨겨져 있어 통로(.)처럼 보이며, 밟으면 T로 드러납니다.");
         System.out.println("함정에 들어갈 때마다 체력이 20 감소하고, 0이면 게임 오버입니다.");
         System.out.println("이동에 성공했을 때만 이동 횟수가 증가합니다.");
-        System.out.println("새 스테이지와 재시작 시 체력 100, 열쇠 0, 이동 횟수 0으로 초기화됩니다.");
+        System.out.println("다음 스테이지에서는 이전 체력을 유지하고, 열쇠와 이동 횟수는 0으로 초기화됩니다.");
+        System.out.println("R로 현재 스테이지를 재시작하면 체력 100, 열쇠 0, 이동 횟수 0으로 초기화됩니다.");
         System.out.println("총 3개 스테이지의 출구에 도착하면 최종 승리합니다.");
     }
 
@@ -72,7 +73,8 @@ public class GameUI
     }
 
     /* 모델은 읽기만 한다. 플레이어를 해당 칸의 요소 위에 표시한다. */
-    public void render(Maze maze, Player player) {
+    public void render(Maze maze, Player player) 
+    {
         System.out.printf("\n[스테이지 %d / 3] 체력: %d / 100 | 열쇠: %d | 이동 횟수: %d%n",
                 manager.getStageNumber(), player.getHp(), player.getKeys(), player.getMoves());
         for (int row = 0; row < maze.getRows(); row++) 
